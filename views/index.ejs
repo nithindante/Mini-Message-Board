@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mini Message Board</title>
+</head>
+<body>
+    
+    <% for (let i = 0; i < messages.length; i++) { %>
+        <div class="userDiv">
+        <a href="<%= messages[i].id %>">View User</a>
+     <li><%=messages[i].text %></li>
+     <li><%=messages[i].user %> </li>
+     <li><%=messages[i].added %> </li>
+     </div>
+     <%} %>
+     
+     <a href="/new">New Member</a>
+</body>
+</html>
